@@ -2,6 +2,7 @@ struc date {
 int day;
 int month;
 int year;
+int time;
 }
 
 struc Aimsgs {
