@@ -10,3 +10,6 @@ int year;
 struc Aimsgs {
     std::string message;
     }
+int main {
+
+}
